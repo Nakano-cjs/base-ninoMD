@@ -1,575 +1,579 @@
-<div align="center"><img src="https://h.uguu.se/zeczOfKNEOXJ.jpeg" width="100%" alt="NAKANO NINO MD Banner"><br>🌸 NAKANO NINO MD
+<div align="center">
 
-ᴡʜᴀᴛsᴀᴘᴘ ᴍᴜʟᴛɪ-ᴅᴇᴠɪᴄᴇ ʙᴏᴛ
+<img src="https://h.uguu.se/zeczOfKNEOXJ.jpeg" width="100%" alt="NAKANO NINO MD Banner">
 
-Modern • Modular • Powerful • Plugin-Based
+<br>
 
-Bot WhatsApp berbasis JavaScript ESM dengan sistem plugin modular, berbagai utilitas, AI integration, downloader, entertainment, group management, dan automation tools.
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=900&color=FF8FC7&center=true&vCenter=true&width=650&lines=NAKANO+NINO+MD;WHATSAPP+MULTI-DEVICE+BOT;POWERED+BY+JAVASCRIPT+ESM" alt="NAKANO NINO MD">
 
-<br>""JavaScript" (https://img.shields.io/badge/JavaScript-ESM-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)" (https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-""Node.js" (https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)" (https://nodejs.org/)
-""WhatsApp" (https://img.shields.io/badge/WhatsApp-Multi--Device-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" (https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
-""Baileys" (https://img.shields.io/badge/Baileys-Nakano-128C7E?style=for-the-badge)" (https://www.npmjs.com/package/nakano-baileys)
-""NPM" (https://img.shields.io/badge/NPM-Package-CB3837?style=for-the-badge&logo=npm)" (https://www.npmjs.com/)
-""License" (https://img.shields.io/badge/License-ISC-blue?style=for-the-badge)" (LICENSE)
+### ᴡʜᴀᴛsᴀᴘᴘ ᴍᴜʟᴛɪ-ᴅᴇᴠɪᴄᴇ ʙᴏᴛ
 
-<br>DEVELOPED BY ALWAYSLENNZ
+**MODERN  •  MODULAR  •  POWERFUL  •  EXTENSIBLE**
 
-"Version 1.0.0" · "JavaScript ESM" · "WhatsApp Automation"
+[![JavaScript](https://img.shields.io/badge/JavaScript-ESM-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Multi--Device-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/)
+[![Baileys](https://img.shields.io/badge/Baileys-Nakano-128C7E?style=for-the-badge)](https://www.npmjs.com/package/nakano-baileys)
+[![NPM](https://img.shields.io/badge/Package-NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/)
+[![License](https://img.shields.io/badge/License-ISC-8A63D2?style=for-the-badge)](LICENSE)
 
-</div>---
+**DEVELOPED & CUSTOMIZED BY ALWAYSLENNZ**
 
-📑 TABLE OF CONTENTS
+`PACKAGE VERSION 2.0.0`  •  `JAVASCRIPT ESM`  •  `WHATSAPP AUTOMATION`
 
-- "🌸 Introduction" (#-introduction)
-- "✨ Features" (#-features)
-- "🧰 Technology Stack" (#-technology-stack)
-- "📸 Preview" (#-preview)
-- "📋 Requirements" (#-requirements)
-- "📥 Installation" (#-installation)
-- "🔐 WhatsApp Pairing" (#-whatsapp-pairing)
-- "⚙️ Configuration" (#️-configuration)
-- "▶️ Running Bot" (#️-running-bot)
-- "🧩 Plugin System" (#-plugin-system)
-- "📂 Project Structure" (#-project-structure)
-- "🛠️ Troubleshooting" (#️-troubleshooting)
-- "🔒 Security" (#-security)
-- "🙏 Credits" (#-credits)
-- "📞 Contact" (#-contact)
+</div>
 
 ---
 
-🌸 INTRODUCTION
+## ✦ NAVIGATION
 
-NAKANO NINO MD adalah project WhatsApp Multi-Device Bot yang dikembangkan menggunakan JavaScript dengan sistem module ESM (ECMAScript Modules).
-
-Project ini menggunakan library Nakano Baileys sebagai engine koneksi WhatsApp.
-
-Dibangun dengan arsitektur modular sehingga fitur-fitur bot dapat dikelola melalui sistem plugin yang terorganisasi.
-
-💎 Project Highlights
-
-- 🚀 Modern JavaScript ESM Architecture.
-- 💬 WhatsApp Multi-Device Connection.
-- 🧩 Modular Plugin Management.
-- 🔐 Pairing Code Authentication.
-- 📦 Extensive Plugin Collection.
-- 🗃️ Database Integration.
-- 🎨 Image & Media Processing.
-- ⚡ Lightweight Runtime Configuration.
-
-«NAKANO NINO MD dikembangkan untuk kebutuhan otomatisasi WhatsApp dan pembelajaran pengembangan bot berbasis JavaScript.»
+- [🌸 Introduction](#-introduction)
+- [💎 Highlights](#-project-highlights)
+- [🖼️ Showcase](#️-showcase)
+- [✨ Feature Ecosystem](#-feature-ecosystem)
+- [🧰 Technology Stack](#-technology-stack)
+- [📋 Requirements](#-requirements)
+- [🚀 Installation](#-installation)
+- [🔐 WhatsApp Pairing](#-whatsapp-pairing)
+- [⚙️ Configuration](#️-configuration)
+- [🧩 Plugin Architecture](#-plugin-architecture)
+- [📁 Project Structure](#-project-structure)
+- [▶️ Application Commands](#️-application-commands)
+- [🛠️ Troubleshooting](#️-troubleshooting)
+- [🔒 Security](#-security)
+- [🙏 Credits](#-credits)
+- [📞 Contact](#-contact)
 
 ---
 
-✨ FEATURES
+## 🌸 INTRODUCTION
 
-Berikut kategori fitur yang tersedia dalam source project.
+**NAKANO NINO MD** adalah WhatsApp Multi-Device Bot berbasis **JavaScript ESM** yang dikembangkan dan dikustomisasi oleh **AlwaysLennz**. Project ini menggunakan package **Nakano Baileys** sebagai library koneksi WhatsApp dan memiliki sistem plugin modular untuk memisahkan fitur berdasarkan kategori.
 
-Icon| Category| Description
-👑| Owner| Fitur pengelolaan bot khusus owner.
-👥| Group| Moderasi dan pengelolaan grup.
-🤖| AI| Integrasi fitur kecerdasan buatan.
-📥| Downloader| Pengunduhan media dari layanan yang didukung.
-🔎| Search| Pencarian informasi.
-🎮| Games| Game dan hiburan interaktif.
-⚔️| RPG| Sistem permainan RPG.
-🏪| Store| Modul toko dan ekonomi.
-🖼️| Canvas| Pemrosesan dan pembuatan gambar.
-🎨| Maker| Berbagai fitur pembuat media.
-🎵| Music| Fitur musik dan audio.
-🎭| Entertainment| Hiburan dan permainan.
-🧰| Tools| Berbagai tools utilitas.
-📰| News| Informasi dan berita.
-🔤| Converter| Konversi format media.
-🌐| Information| Informasi dan pencarian data.
-📡| Broadcast| Modul pengiriman pesan massal.
-🛡️| Protection| Fitur perlindungan grup.
-🔗| Jadibot| Modul pengelolaan bot tambahan.
+Source ini merupakan pengembangan/fork dari **Itsuki MD** karya AlwaysLennz. Struktur dasar bot, handler, sistem plugin, serializer, dan sejumlah plugin bawaan berasal dari **Ourin MD**. Atribusi upstream dipertahankan sesuai dokumen credits project.
 
-Note: Ketersediaan dan fungsi setiap command mengikuti implementasi plugin. Beberapa fitur membutuhkan API key atau layanan eksternal.
+> A flexible WhatsApp automation project — built with JavaScript, modular plugins, and the open-source ecosystem.
 
----
+## 💎 PROJECT HIGHLIGHTS
 
-🧰 TECHNOLOGY STACK
+| Component | Description |
+|:--|:--|
+| 💬 WhatsApp connection | Koneksi WhatsApp Multi-Device melalui Nakano Baileys. |
+| 🔐 Authentication | Pairing Code atau QR sesuai pengaturan session dan dukungan library. |
+| 🧩 Plugin loader | Memuat plugin dari direktori `plugins/`. |
+| ♻️ Hot reload | Watcher pengembangan untuk memuat ulang plugin saat file berubah. |
+| 🗃️ Database | Database project disimpan di direktori `database/`. |
+| 🛡️ Group protection | Konfigurasi template anti-link, anti-delete, anti-sticker, anti-media, dan proteksi lainnya. |
+| ⏱️ Scheduler | Modul penjadwalan, reset harian, dan pemeriksaan tugas berkala. |
+| 🖼️ Asset manager | Memuat aset gambar, audio, video, dan font dari konfigurasi. |
+| 🎛️ Runtime settings | Mode bot, prefix, pesan sistem, UI, dan pengaturan fitur dapat dikonfigurasi. |
 
-Teknologi utama yang digunakan dalam project ini.
+## 🖼️ SHOWCASE
 
-Technology| Description
-🟨 JavaScript| Bahasa pemrograman utama.
-🟩 Node.js| JavaScript runtime environment.
-💬 WhatsApp| Platform komunikasi.
-🔗 Nakano Baileys| WhatsApp connection library.
-📦 NPM| Package manager.
-🗃️ SQLite| Database dependency.
-🎨 Canvas| Image rendering.
-🖼️ Sharp| Image processing.
-🌐 Axios| HTTP request handling.
-🎬 FFmpeg| Audio dan video processing.
+<div align="center">
 
-📚 Dependencies
+### 🌸 Main Menu & Bot Identity
 
-Library utama yang digunakan antara lain:
+<img src="assets/images/nakano-allmenu.jpg" width="92%" alt="Nakano Nino MD Main Menu">
 
-- "nakano-baileys"
-- "@napi-rs/canvas"
-- "better-sqlite3"
-- "axios"
-- "express"
-- "sharp"
-- "jimp"
-- "cheerio"
-- "qrcode"
-- "pino"
+<br><br>
 
-Lihat "package.json" untuk daftar dependency lengkap.
+### 👋 Welcome Experience
 
----
+<img src="assets/images/nakano-welcome.jpg" width="92%" alt="Nakano Welcome Preview">
 
-📸 PREVIEW
+<br><br>
 
-<div align="center">🌸 Main Menu
+### 🎮 Games & RPG
 
-<img src="https://placehold.co/900x500/211a2b/ff8fc7/png?text=NAKANO+NINO+MD+MAIN+MENU" width="90%" alt="Main Menu Preview"><br><br>
+<img src="assets/images/nakano-games.jpg" width="44%" alt="Nakano Games Preview">
+<img src="assets/images/nakano-rpg.jpg" width="44%" alt="Nakano RPG Preview">
 
-⚙️ Bot Features
+<br><br>
 
-<img src="https://placehold.co/900x500/211a2b/ff8fc7/png?text=BOT+FEATURES+PREVIEW" width="90%" alt="Features Preview"><br><br>
+### 🏪 Store & OTP
 
-💬 WhatsApp Interaction
+<img src="assets/images/nakano-store.jpg" width="44%" alt="Nakano Store Preview">
+<img src="assets/images/nakano-otp.jpg" width="44%" alt="Nakano OTP Preview">
 
-<img src="https://placehold.co/900x500/211a2b/ff8fc7/png?text=WHATSAPP+BOT+PREVIEW" width="90%" alt="WhatsApp Preview"></div>«Ganti URL gambar preview di atas dengan direct image URL milikmu. Gunakan URL gambar PNG, JPG, WEBP, atau GIF yang dapat diakses secara publik.»
+</div>
 
----
+> Banner utama README menggunakan direct image URL. Gambar showcase lain memakai file gambar yang memang tersedia di repository, sehingga tidak perlu layanan hosting eksternal.
 
-📋 REQUIREMENTS
+## ✨ FEATURE ECOSYSTEM
 
-Sebelum melakukan instalasi, pastikan perangkat memenuhi persyaratan berikut.
+Repository memiliki direktori plugin untuk beberapa kategori berikut:
 
-Requirement| Minimum
-🟩 Node.js| 22.0.0+
-📦 NPM| Sesuai versi Node.js
-💾 Storage| Menyesuaikan dependency dan database
-🌐 Internet| Koneksi stabil
-📱 WhatsApp| Akun aktif
+| Icon | Plugin category | Gambaran fungsi |
+|:--:|:--|:--|
+| 🤖 | `ai` | Plugin integrasi AI dan pemrosesan prompt. |
+| 🌸 | `anime` | Fitur dan informasi bertema anime. |
+| 📰 | `berita` | Fitur informasi/berita. |
+| 🎨 | `canvas` | Pemrosesan dan pembuatan gambar berbasis canvas. |
+| 🔄 | `convert`, `converter` | Utilitas konversi. |
+| 📥 | `download`, `downloader` | Plugin pengunduhan media. |
+| 💰 | `economy`, `store` | Fitur ekonomi dan toko. |
+| 🎭 | `fun`, `games`, `game`, `entertainment` | Hiburan dan permainan. |
+| 👥 | `group` | Pengelolaan dan moderasi grup. |
+| 🖼️ | `image`, `maker`, `ephoto` | Utilitas gambar dan media kreatif. |
+| ℹ️ | `info`, `information` | Informasi dan utilitas terkait. |
+| 🕌 | `islamic`, `religi` | Fitur religi. |
+| 👑 | `owner` | Perintah khusus owner. |
+| 🖥️ | `panel`, `vps` | Utilitas panel/server. |
+| ⚔️ | `rpg`, `clan` | Sistem permainan RPG dan clan. |
+| 🔎 | `search` | Pencarian data dan konten. |
+| 🏷️ | `stalker` | Pencarian informasi akun/layanan yang didukung plugin. |
+| 🧰 | `tools`, `utility`, `cek` | Beragam tools dan pemeriksaan. |
+| 🔊 | `tts`, `musik`, `media` | Audio, musik, dan media. |
+| 👤 | `user` | Fitur untuk pengguna. |
+| 📡 | `jpm`, `pushkontak` | Fitur distribusi pesan/kontak sesuai implementasi plugin. |
 
-Check Node.js
+**Catatan:** Kategori di atas diambil dari direktori plugin pada source. Ketersediaan command, batas akses, dan kebutuhan API mengikuti implementasi masing-masing file plugin. Tidak semua kategori berarti setiap fitur selalu aktif atau bebas API key.
 
+## 🧰 TECHNOLOGY STACK
+
+| Technology | Role |
+|:--|:--|
+| 🟨 JavaScript ESM | Bahasa dan module system utama. |
+| 🟩 Node.js | Runtime aplikasi. |
+| 💬 WhatsApp | Platform komunikasi. |
+| 🔗 Nakano Baileys | Library koneksi WhatsApp (dependency alias `nakano`). |
+| 📦 NPM | Instalasi dan pengelolaan dependency. |
+| 🗃️ better-sqlite3 | Database SQLite. |
+| 🎨 `@napi-rs/canvas` | Rendering canvas. |
+| 🖼️ `sharp`, `jimp` | Pemrosesan gambar. |
+| 🌐 `axios`, `undici`, `node-fetch` | HTTP/network requests. |
+| 🎬 FFmpeg | Pemrosesan audio/video melalui dependency FFmpeg. |
+| 🧾 `pino`, `chalk`, `gradient-string` | Logging dan tampilan terminal. |
+
+### 📦 IMPORTANT DEPENDENCIES
+
+Daftar dependency lengkap dan versi package terdapat di `package.json`. Beberapa dependency utama:
+
+```text
+nakano (alias: nakano-baileys)
+@napi-rs/canvas
+better-sqlite3
+axios
+express
+sharp
+jimp
+cheerio
+qrcode
+pino
+fluent-ffmpeg
+@ffmpeg-installer/ffmpeg
+@google/generative-ai
+```
+
+## 📋 REQUIREMENTS
+
+| Requirement | Version / Detail |
+|:--|:--|
+| 🟩 Node.js | `>=22` (sesuai `package.json`) |
+| 📦 NPM | Versi yang kompatibel dengan Node.js |
+| 🌐 Internet | Koneksi stabil |
+| 💾 Storage | Ruang untuk dependency, session, database, dan media sementara |
+| 📱 WhatsApp | Akun aktif untuk proses pairing |
+
+Periksa versi runtime:
+
+```bash
 node -v
 npm -v
+```
 
-Jika Node.js belum memenuhi persyaratan, lakukan pembaruan terlebih dahulu.
+## 🚀 INSTALLATION
 
----
+### 01 — Dapatkan source
 
-📥 INSTALLATION
+Clone repository milikmu atau upload/ekstrak source ZIP ke server:
 
-1. Clone Repository
-
-Jika source sudah tersedia di repository GitHub:
-
+```bash
 git clone REPOSITORY_URL
+cd NAMA_FOLDER_PROJECT
+```
 
-Atau ekstrak file ZIP source yang sudah kamu miliki.
+Ganti `REPOSITORY_URL` dan `NAMA_FOLDER_PROJECT` sesuai repository dan nama folder yang digunakan.
 
-2. Enter Project Directory
+### 02 — Install dependencies
 
-cd NAKANO-NINO-MD
-
-Sesuaikan nama folder dengan direktori project.
-
-3. Install Dependencies
-
+```bash
 npm install
+```
 
-Tunggu sampai seluruh dependency berhasil diinstal.
+Tunggu sampai instalasi selesai. Jika dependency native gagal dipasang, periksa versi Node.js dan tool build yang dibutuhkan sistem operasi.
 
-4. Configure Bot
+### 03 — Atur konfigurasi
 
-Buka file:
+Buka file konfigurasi:
 
+```bash
 nano config.js
+```
 
-Sesuaikan konfigurasi nomor bot, owner, prefix, dan pengaturan lainnya.
+Sesuaikan nomor pairing, owner, prefix, API key, pembayaran, dan integrasi lain yang memang akan digunakan. Jangan mengunggah kredensial pribadi ke repository publik.
 
-5. Start Bot
+### 04 — Jalankan bot
 
+```bash
 npm start
+```
 
----
+Untuk mode pengembangan:
 
-🔐 WHATSAPP PAIRING
+```bash
+npm run dev
+```
 
-NAKANO NINO MD menyediakan konfigurasi nomor WhatsApp untuk proses autentikasi.
+## 🔐 WHATSAPP PAIRING
 
-📱 Pairing Number
+Pengaturan autentikasi WhatsApp berada di dalam object `session` pada `config.js`.
 
-Buka "config.js" dan cari bagian berikut:
-
+```javascript
 session: {
-    // 📱 Nomor WhatsApp yang akan digunakan sebagai BOT.
-    // Format internasional tanpa tanda +.
-    // Contoh: 62827728xxxxxxxx
+  // Nomor WhatsApp yang akan dipasangkan sebagai nomor BOT.
+  // Gunakan format internasional tanpa tanda plus.
+  // Contoh format Indonesia: 628xxxxxxxxxx
+  pairingNumber: "628xxxxxxxxxx",
 
-    pairingNumber: "628xxxxxxxxxx",
-
-    // true  = Pairing Code
-    // false = QR Code
-
-    usePairingCode: true,
+  // true  = meminta Pairing Code
+  // false = menggunakan QR flow (jika didukung alur koneksi)
+  usePairingCode: true,
 },
+```
 
-🇮🇩 Indonesian Number Format
+### Format nomor Indonesia
 
-Format Salah| Format Benar
-"0827xxxxxxxx"| "62827xxxxxxxx"
-"0812xxxxxxxx"| "62812xxxxxxxx"
-"+628xxxxxxxx"| "628xxxxxxxx"
+| Hindari | Gunakan |
+|:--|:--|
+| `0827xxxxxxxx` | `62827xxxxxxxx` |
+| `0812xxxxxxxx` | `62812xxxxxxxx` |
+| `+628xxxxxxxx` | `628xxxxxxxx` |
 
-Penting:
+### Pairing Code
 
-- Gunakan nomor WhatsApp yang benar.
-- Jangan menggunakan tanda "+".
-- Jangan menggunakan spasi.
-- Jangan menggunakan tanda strip.
-- Jangan menggunakan angka "0" setelah kode negara.
+1. Isi `session.pairingNumber` dengan nomor WhatsApp bot.
+2. Atur `session.usePairingCode` menjadi `true`.
+3. Jalankan `npm start`.
+4. Ikuti instruksi pairing yang muncul di terminal.
+5. Di WhatsApp, buka **Perangkat Tertaut** dan pilih opsi menautkan dengan nomor telepon jika tersedia.
+6. Masukkan kode yang ditampilkan terminal.
+7. Tunggu sampai koneksi berhasil.
 
-🔑 Login with Pairing Code
+### QR Code
 
-1. Buka file "config.js".
-2. Masukkan nomor WhatsApp bot.
-3. Atur "usePairingCode" menjadi "true".
-4. Jalankan bot menggunakan "npm start".
-5. Tunggu sampai pairing code muncul di terminal.
-6. Buka WhatsApp pada perangkat utama.
-7. Masuk ke Perangkat Tertaut.
-8. Pilih Tautkan dengan nomor telepon jika tersedia.
-9. Masukkan pairing code dari terminal.
-10. Tunggu hingga bot berhasil terhubung.
+Atur `usePairingCode: false`, lalu jalankan ulang bot. Ikuti QR flow yang ditampilkan oleh proses koneksi jika tersedia.
 
-📷 Login with QR Code
+> 🔒 Jangan pernah membagikan pairing code, folder session, atau kredensial autentikasi. Jangan commit data session ke GitHub.
 
-Jika ingin menggunakan QR Code:
+## ⚙️ CONFIGURATION
 
-usePairingCode: false,
+Semua contoh di bawah mengikuti nama object yang ada di `config.js` source. Ubah nilai sesuai kebutuhan; jangan mengganti nama key tanpa memeriksa kode yang membacanya.
 
-Kemudian jalankan ulang bot dan ikuti instruksi QR yang ditampilkan terminal.
+### 👤 Owner
 
-«Jangan membagikan pairing code atau session WhatsApp kepada siapa pun.»
-
----
-
-⚙️ CONFIGURATION
-
-File "config.js" merupakan pusat pengaturan utama NAKANO NINO MD.
-
-Berikut beberapa konfigurasi penting.
-
-👤 Owner Configuration
-
+```javascript
 owner: {
-    name: "AlwaysLennz",
-    number: [
-        "628xxxxxxxxxx"
-    ],
+  name: "AlwaysLennz",
+  number: ["628xxxxxxxxxx"],
 },
+```
 
-Keterangan:
+`owner.name` adalah nama owner, sedangkan `owner.number` berupa array nomor owner.
 
-- "name": Nama pemilik bot.
-- "number": Nomor WhatsApp owner.
-- Mendukung lebih dari satu nomor owner melalui array.
+### 📱 Session
 
-🤖 Bot Configuration
+```javascript
+session: {
+  pairingNumber: "628xxxxxxxxxx",
+  usePairingCode: true,
+},
+```
 
+`pairingNumber` adalah nomor akun WhatsApp bot yang akan dipasangkan. Ini berbeda dari daftar `owner.number`.
+
+### 🤖 Bot identity & mode
+
+```javascript
 bot: {
-    name: "NAKANO NINO MD",
-    version: "2.0.0",
-    developer: "AlwaysLennz",
+  name: "NAKANO NINO MD",
+  version: "1.0.0",
+  developer: "AlwaysLennz",
 },
-
-💬 Command Configuration
-
-command: {
-    prefix: ".",
-},
-
-Prefix merupakan karakter awal untuk menjalankan command.
-
-Contoh:
-
-.menu
-.ping
-.owner
-
-🌐 Bot Mode
 
 mode: "public",
 
-Mode penggunaan mengikuti pemeriksaan mode yang diterapkan pada handler bot.
+command: {
+  prefix: ".",
+},
+```
 
-🖼️ Assets Configuration
+`mode` mengatur mode bot sesuai implementasi handler. `command.prefix` menentukan awalan perintah.
 
-Bagian assets digunakan untuk menentukan lokasi file gambar, video, audio, dan font.
+### 🖼️ Assets
 
-Contoh:
+Object `assets` memetakan nama aset ke lokasi file atau URL. Contoh yang ada di source:
 
+```javascript
 assets: {
-    "nakano-allmenu": "./assets/images/nakano-allmenu.jpg",
-    "nakano-welcome": "./assets/images/nakano-welcome.jpg",
-    "nakano-mp4": "./assets/video/nakano.mp4",
+  "nakano-allmenu": "./assets/images/nakano-allmenu.jpg",
+  "nakano-welcome": "./assets/images/nakano-welcome.jpg",
+  "nakano-mp4": "./assets/video/nakano.mp4",
+  "nakano-mp3": "./assets/audio/nakano.mp3",
+},
+```
+
+Pastikan path file benar-benar tersedia. Source juga memiliki aset lain di `assets/images/`, `assets/audio/`, `assets/video/`, dan `assets/fonts/`.
+
+### 🧩 Features & UI
+
+```javascript
+features: {
+  antiSpam: true,
+  antiSpamInterval: 3000,
+  antiCall: false,
+  blockIfCall: false,
+  autoTyping: true,
+  autoRead: true,
+  logMessage: true,
+  dailyLimitReset: true,
+  smartTriggers: false,
 },
 
-Pastikan seluruh file yang dipanggil tersedia pada direktori yang sesuai.
+ui: {
+  menuVariant: 1,
+},
+```
 
-🎨 Sticker Configuration
+Object `features` mengatur perilaku otomatis seperti anti-spam, auto-typing, auto-read, dan logging. Object `ui` memilih varian menu yang digunakan.
 
-Konfigurasi sticker digunakan untuk menentukan identitas paket sticker.
+### 🛡️ Group protection
 
-Sesuaikan nilai "packname" dan "author" pada bagian sticker di "config.js".
+Object `groupProtection` berisi template pesan respons untuk sejumlah proteksi, antara lain anti-link, anti-view-once, anti-delete, anti-sticker, anti-media, anti-bot, dan pesan ketika bot belum menjadi admin. Efek sebenarnya bergantung pada handler dan pengaturan grup.
 
-💳 Payment Configuration
+### 🗃️ Database & backup
 
-Konfigurasi pembayaran tersedia di bagian "payment".
+```javascript
+database: {
+  path: "./database/main",
+},
 
-Beberapa informasi yang dapat disesuaikan:
+backup: {
+  enabled: false,
+  intervalHours: 24,
+  retainDays: 7,
+},
+```
 
-- DANA.
-- GoPay.
-- Nama rekening.
-- QRIS.
-- QRIS URL.
-- Metode pembayaran.
+Atur lokasi database dan kebijakan backup dengan mempertimbangkan kapasitas penyimpanan server.
 
-Isi informasi pembayaran menggunakan data milik sendiri.
+### ⏱️ Scheduler & registration
 
-Security: Jangan mempublikasikan informasi pembayaran pribadi atau API key tanpa pertimbangan keamanan.
+Object `scheduler` mengatur waktu reset terjadwal. Object `registration` mengatur status pendaftaran dan reward awal bila fitur tersebut digunakan.
 
----
+### 💳 Payment & donation
 
-▶️ RUNNING BOT
+Object `payment` dan `donasi` menyediakan konfigurasi metode pembayaran, QRIS, tautan donasi, dan informasi penerima. Ganti semua placeholder dengan data milikmu sendiri. Untuk repository publik, gunakan data contoh atau kosongkan informasi sensitif.
 
-Start
+### 📣 WhatsApp channel
 
-npm start
+Object `saluran` menyimpan ID, nama, dan tautan channel WhatsApp yang digunakan oleh project.
 
-Development
+### ☁️ External services & API keys
 
-npm run dev
+Konfigurasi `APIkey`, `geminiApiKey`, `pakasir`, `jasaotp`, `pterodactyl`, `digitalocean`, `vercel`, `broadcast`, `internalApi`, dan `mediaServer` dipakai oleh integrasi tertentu. Isi hanya layanan yang benar-benar digunakan. Simpan token dan API key secara privat; jangan masukkan kredensial aktif ke README atau commit publik.
 
-Production
+### 🧪 Development mode
 
-npm run start:prod
+```javascript
+dev: {
+  enabled: process.env.NODE_ENV === "development",
+  watchPlugins: true,
+  watchSrc: false,
+  debugLog: false,
+},
+```
 
-Stop Bot
+Pengaturan ini mengendalikan mode pengembangan dan watcher. Hot reload plugin aktif sesuai konfigurasi dev dan mekanisme watcher pada `index.js`.
 
-Tekan:
+## 🧩 PLUGIN ARCHITECTURE
 
-CTRL + C
+Plugin berada di direktori `plugins/` dan dimuat oleh plugin loader project. Source memiliki kategori plugin yang cukup luas. Contoh direktori:
 
----
-
-🧩 PLUGIN SYSTEM
-
-NAKANO NINO MD menggunakan sistem plugin modular.
-
-Direktori plugin:
-
-plugins/
-
-Plugin dikelompokkan berdasarkan kategori sehingga lebih mudah dikelola.
-
-Contoh:
-
+```text
 plugins/
 ├── ai/
 ├── anime/
 ├── berita/
 ├── canvas/
+├── cek/
+├── cecan/
+├── clan/
 ├── convert/
+├── converter/
+├── downloader/
 ├── download/
+├── ephoto/
 ├── economy/
 ├── entertainment/
+├── fun/
 ├── game/
+├── games/
 ├── group/
 ├── image/
 ├── information/
+├── info/
 ├── islamic/
+├── jpm/
 ├── main/
 ├── maker/
 ├── media/
+├── musik/
+├── other/
 ├── owner/
 ├── panel/
+├── pushkontak/
+├── random/
+├── religi/
 ├── rpg/
 ├── search/
+├── stalker/
 ├── sticker/
 ├── store/
 ├── tools/
 ├── tts/
-└── utility/
+├── user/
+├── utility/
+└── vps/
+```
 
-Setiap plugin memiliki tanggung jawab fitur masing-masing.
+**Tips pengembangan plugin:**
 
-Keuntungan sistem modular:
+- Ikuti pola import/export plugin yang sudah ada.
+- Periksa helper dan serializer yang digunakan plugin lain.
+- Pastikan nama command tidak bentrok.
+- Tangani error dan validasi input.
+- Periksa kebutuhan API key atau dependency eksternal.
+- Uji plugin di lingkungan development sebelum dipakai pada bot utama.
 
-- 📦 Pengelolaan fitur lebih terstruktur.
-- 🧩 Mudah menambahkan plugin.
-- 🛠️ Mempermudah proses maintenance.
-- 🔍 Memudahkan pencarian source.
-- ⚡ Memisahkan implementasi fitur berdasarkan kategori.
+## 📁 PROJECT STRUCTURE
 
-Perhatikan format export dan struktur plugin yang sudah digunakan project sebelum menambahkan plugin baru.
-
----
-
-📂 PROJECT STRUCTURE
-
-Gambaran struktur utama project:
-
+```text
 NAKANO-NINO-MD/
-│
 ├── assets/
 │   ├── audio/
 │   ├── fonts/
 │   ├── images/
 │   └── video/
-│
 ├── case/
 │   └── nakano.js
-│
-├── config.js
-│
 ├── data/
-│
 ├── database/
 │   ├── ai_chat/
+│   ├── asset-cache/
+│   ├── autoreply_media/
+│   ├── cpanel/
 │   ├── main/
 │   └── stickerreply/
-│
 ├── plugins/
 │   ├── ai/
-│   ├── download/
 │   ├── group/
 │   ├── owner/
 │   ├── rpg/
 │   ├── search/
-│   ├── store/
-│   └── tools/
-│
+│   ├── tools/
+│   └── ...
 ├── src/
-│
+│   └── lib/
+├── config.js
 ├── index.js
-│
 ├── package.json
-│
+├── CREDITS.md
 └── README.md
+```
 
-📖 Directory Description
+| Path | Purpose |
+|:--|:--|
+| `assets/` | Aset gambar, audio, video, dan font. |
+| `case/` | Handler/case tambahan. |
+| `data/` | Data pendukung aplikasi. |
+| `database/` | Penyimpanan data aplikasi. |
+| `plugins/` | Kumpulan plugin bot. |
+| `src/` | Koneksi, handler, scheduler, database, logger, dan modul internal. |
+| `config.js` | Konfigurasi utama. |
+| `index.js` | Entry point dan inisialisasi bot. |
+| `package.json` | Metadata, scripts, runtime, dan dependencies. |
+| `CREDITS.md` | Atribusi upstream dan kontributor. |
 
-Directory| Function
-"assets/"| Media, gambar, audio, video, dan font.
-"case/"| Handler dan implementasi case.
-"data/"| Data pendukung fitur.
-"database/"| Penyimpanan data bot.
-"plugins/"| Kumpulan plugin bot.
-"src/"| Library dan modul pendukung.
-"config.js"| Konfigurasi utama.
-"index.js"| Entry point aplikasi.
-"package.json"| Dependency dan scripts.
+## ▶️ APPLICATION COMMANDS
 
----
+| Command | Fungsi |
+|:--|:--|
+| `npm start` | Menjalankan bot dengan opsi runtime produksi yang ditentukan package. |
+| `npm run dev` | Menjalankan `index.js` untuk pengembangan. |
+| `npm run start:prod` | Menjalankan bot dengan opsi runtime produksi alternatif. |
+| `npm test` | Saat ini hanya menampilkan pesan bahwa test belum dikonfigurasi. |
 
-🛠️ TROUBLESHOOTING
+Hentikan proses foreground dengan `CTRL + C`.
 
-❌ Error: Cannot Find Module
+## 🛠️ TROUBLESHOOTING
 
-Solusi:
+| Kendala | Pemeriksaan awal |
+|:--|:--|
+| `Cannot find module` | Jalankan `npm install`, lalu periksa path import dan nama package. |
+| Pairing tidak muncul | Periksa `session.pairingNumber`, `usePairingCode`, koneksi, dan log library. |
+| Koneksi terputus | Periksa jaringan, status akun WhatsApp, dan session. |
+| Plugin gagal dimuat | Periksa syntax, export, dependency, dan log plugin. |
+| Database gagal dibuka | Periksa path `database.path`, permission, dan file database. |
+| API gagal merespons | Periksa URL layanan, API key, kuota, dan koneksi internet. |
+| Media tidak dapat diproses | Periksa dependency media/FFmpeg dan file input. |
 
-npm install
+Saat meminta bantuan, sertakan pesan error yang relevan dan hapus token, nomor pribadi, serta data session dari log yang dibagikan.
 
-❌ Pairing Code Tidak Muncul
+## 🔒 SECURITY & PRIVACY
 
-Periksa:
+- Jangan commit folder session atau kredensial WhatsApp.
+- Jangan publikasikan pairing code, API key, token panel, atau token cloud.
+- Ganti semua placeholder kredensial sebelum menjalankan integrasi terkait.
+- Batasi akses server dan file konfigurasi.
+- Backup database dan konfigurasi secara aman.
+- Gunakan plugin dari sumber yang dipercaya.
+- Patuhi ketentuan WhatsApp dan hukum yang berlaku saat menggunakan automation.
 
-- Nomor pairing sudah benar.
-- Format nomor internasional.
-- "usePairingCode" bernilai "true".
-- Koneksi internet stabil.
-- Implementasi pairing pada library berjalan dengan baik.
+## 🙏 CREDITS & ATTRIBUTION
 
-❌ Session Disconnected
+| Project / Contributor | Attribution |
+|:--|:--|
+| **AlwaysLennz** | Pengembang Itsuki MD dan pengembang/kustomisasi Nakano Nino MD. |
+| **AlwaysLennz / Itsuki MD** | Upstream struktur dasar, handler, plugin system, serializer, dan sejumlah plugin bawaan. |
+| **Nakano Baileys** | Library koneksi WhatsApp yang digunakan melalui dependency alias `nakano`. |
+| **Open-source contributors** | Para pengembang library dan tools yang digunakan project. |
 
-Periksa koneksi WhatsApp dan terminal.
+Untuk keterangan atribusi lebih lanjut, baca [`CREDITS.md`](CREDITS.md). Daftar kontributor yang ditampilkan bot dapat diperiksa melalui perintah `.tqto` sesuai implementasi source.
 
-Jika session mengalami kerusakan, hentikan bot terlebih dahulu sebelum melakukan pengelolaan ulang session.
+## 📞 CONTACT & DEVELOPER
 
-❌ Plugin Error
+<div align="center">
 
-Periksa:
+<img src="assets/images/lennz.jpg" width="150" alt="AlwaysLennz">
 
-- Syntax JavaScript.
-- Import dan export.
-- Dependency plugin.
-- Struktur plugin.
-- API key jika diperlukan.
+### 🌸 ALWAYSLENNZ
 
-❌ Database Error
+**NAKANO NINO MD — DEVELOPER & CUSTOMIZATION**
 
-Pastikan direktori database dapat ditulis oleh proses Node.js dan tidak sedang digunakan secara bersamaan oleh proses lain.
+[![Telegram](https://img.shields.io/badge/Telegram-@lxyst-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/lxyst)
 
----
+[![WhatsApp Channel](https://img.shields.io/badge/WhatsApp-NAKANO_CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029Vb9XitfGZNCv6gbxSJ2z)
 
-🔒 SECURITY
+<br>
 
-Keamanan merupakan bagian penting dalam pengoperasian bot.
+**THANK YOU FOR USING NAKANO NINO MD**
 
-Beberapa hal yang harus diperhatikan:
+*Made with ❤️ by AlwaysLennz*
 
-- 🔐 Jangan membagikan session WhatsApp.
-- 🔑 Jangan mempublikasikan API key.
-- 📱 Jangan membagikan pairing code.
-- 🗃️ Lakukan backup database secara berkala.
-- 🛡️ Batasi akses server.
-- 🚫 Jangan menjalankan plugin dari sumber tidak terpercaya.
-- ⚠️ Gunakan fitur bot secara bertanggung jawab.
+`JAVASCRIPT ESM`  •  `NAKANO BAILEYS`  •  `WHATSAPP AUTOMATION`
 
----
-
-🙏 CREDITS
-
-Terima kasih kepada seluruh developer dan project open-source yang menjadi bagian dari ekosistem pengembangan NAKANO NINO MD.
-
-Developer / Project| Contribution
-AlwaysLennz| Developer & Customization
-Zann| Ourin MD Upstream
-Nakano Baileys| WhatsApp Connection Library
-Node.js| JavaScript Runtime
-Open Source Community| Dependencies & Tools
-
-Penghargaan kepada seluruh kontributor yang telah mengembangkan teknologi open-source.
-
----
-
-📞 CONTACT & DEVELOPER
-
-<div align="center"><img src="https://placehold.co/240x240/211a2b/ff8fc7/png?text=ALWAYSLENNZ" width="150" alt="AlwaysLennz">🌸 ALWAYSLENNZ
-
-NAKANO NINO MD DEVELOPER
-
-<br>""Telegram" (https://img.shields.io/badge/Telegram-@lxyst-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)" (https://t.me/lxyst)
-
-""WhatsApp Channel" (https://img.shields.io/badge/WhatsApp-Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)" (https://whatsapp.com/channel/0029Vb9XitfGZNCv6gbxSJ2z)
-
-<br>THANK YOU FOR USING NAKANO NINO MD!
-
-"Made with ❤️ by AlwaysLennz"
-
-</div>---
-
-<div align="center">🌸 NAKANO NINO MD
-
-POWERED BY JAVASCRIPT & NAKANO BAILEYS
-
-© 2026 AlwaysLennz. All Rights Reserved.
+© 2026 **ALWAYSLENNZ**. All rights reserved.
 
 </div>

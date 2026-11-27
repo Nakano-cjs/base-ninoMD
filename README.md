@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://h.uguu.se/zeczOfKNEOXJ.jpeg" width="100%" alt="NAKANO NINO MD Banner">
+<img src="https://u.pone.rs/yeqodfgo.jpg" width="100%" alt="NAKANO NINO MD Banner">
 
 <br>
 
